@@ -1,0 +1,108 @@
+:root {
+    --purple-main: #4b208c;
+    --green-accent: #20b460;
+    --dark-bg: #0f0f0f;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Colores Dinámicos */
+.text-purple { color: var(--purple-main); }
+.bg-purple { background-color: var(--purple-main); }
+.text-green { color: var(--green-accent); }
+.bg-dark-custom { background-color: var(--dark-bg); }
+.bg-light-purple { background-color: #f3f0f7; border-left: 5px solid var(--purple-main); }
+
+.text-gradient {
+    background: linear-gradient(90deg, #8e44ad, var(--green-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+/* Hero */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(15, 15, 15, 0.85), rgba(75, 32, 140, 0.3)), 
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072') center/cover no-repeat;
+}
+
+/* Botones */
+.btn-custom {
+    background-color: var(--green-accent);
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: all 0.4s;
+    box-shadow: 0 4px 15px rgba(32, 180, 96, 0.3);
+}
+
+.btn-custom:hover {
+    background-color: #1a924d;
+    transform: translateY(-5px);
+    color: white;
+}
+
+/* Tarjetas de Servicio */
+.service-card-dark {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.service-card-dark:hover {
+    border-color: var(--green-accent);
+    transform: scale(1.05);
+}
+
+.icon-circle {
+    width: 50px;
+    height: 50px;
+    background: var(--purple-main);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.underline {
+    width: 80px;
+    height: 4px;
+    background: var(--green-accent);
+}
+
+/* Estilo para el logo en fondo blanco */
+.nav-logo {
+    height: 55px; /* Tamaño ideal para que sea legible sin romper el diseño */
+    width: auto;
+    filter: brightness(1); /* Asegura que los colores originales resalten */
+}
+
+/* Ajuste de los enlaces para que no se pierdan */
+.navbar-light .navbar-nav .nav-link {
+    color: #333 !important;
+    padding: 0.5rem 1.2rem;
+    transition: color 0.3s;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: var(--purple-main) !important; /* El morado de tu logo al pasar el mouse */
+}
+
+/* Sombra suave para separar el navbar del contenido */
+.navbar {
+    border-bottom: 2px solid #f8f9fa;
+}
+
+/* Retocamos el Hero para que el texto respire mejor ya que no hay logo central */
+.hero-section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
